@@ -3,7 +3,7 @@
 ![Tool: stress-ng](https://img.shields.io/badge/Tool-stress--ng-E74C3C?style=flat-square)
 ![Category: Tool Guide](https://img.shields.io/badge/Category-Tool%20Guide-3498DB?style=flat-square)
 
-The stress-ng monitoring configuration lives at `monitoring/stress-ng/alert-rules.yml`. These rules fire during an active stress run and are evaluated by the monitoring side-car that polls Windows Performance Counters on each target node via WMI.
+The stress-ng monitoring configuration lives at `tools/stress-ng/monitoring/alerts/alert-rules.yml`. These rules fire during an active stress run and are evaluated by the monitoring side-car that polls Windows Performance Counters on each target node via WMI.
 
 ---
 
@@ -96,7 +96,7 @@ Get-Counter -ComputerName $nodes -Counter $counters -SampleInterval 10 -Continuo
 
 ## Customising Alert Thresholds
 
-Edit `monitoring/stress-ng/alert-rules.yml` to adjust thresholds for your hardware:
+Edit `tools/stress-ng/monitoring/alerts/alert-rules.yml` to adjust thresholds for your hardware:
 
 ```yaml
 alert_rules:

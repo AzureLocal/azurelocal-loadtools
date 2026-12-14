@@ -134,7 +134,7 @@ Each pushed metric contains these core fields:
 >
 ## Alert Rules
 
-Predefined alert thresholds in `monitoring/alerts/alert-rules.yml`:
+Predefined alert thresholds in `tools/vmfleet/monitoring/alerts/alert-rules.yml`:
 
 ```yaml
 alerts:

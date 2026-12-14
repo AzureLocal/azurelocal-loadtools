@@ -90,7 +90,7 @@ After a test completes, you will have:
 |-----------|------|
 | Scripts | `tools/hammerdb/scripts/` |
 | Workload Profiles | `tools/hammerdb/config/profiles/` |
-| Alert Rules | `tools/hammerdb/monitoring/alert-rules.yml` |
+| Alert Rules | `tools/hammerdb/monitoring/alerts/alert-rules.yml` |
 | Report Templates | `tools/hammerdb/reports/templates/` |
 | Tests | `tools/hammerdb/tests/` |
 | Logs | `tools/hammerdb/logs/` |

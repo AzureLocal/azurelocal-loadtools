@@ -3,7 +3,7 @@
 ![Tool: stress-ng](https://img.shields.io/badge/Tool-stress--ng-E74C3C?style=flat-square)
 ![Category: Tool Guide](https://img.shields.io/badge/Category-Tool%20Guide-3498DB?style=flat-square)
 
-Workload profiles are YAML files stored in `config/profiles/stress-ng/`. They define the stressor mix, worker count, and timeout for each test scenario. `Start-StressNgTest.ps1` loads the selected profile and translates its settings into stress-ng command-line arguments sent over SSH to each target node.
+Workload profiles are YAML files stored in `tools/stress-ng/config/profiles/`. They define the stressor mix, worker count, and timeout for each test scenario. `Start-StressNgTest.ps1` loads the selected profile and translates its settings into stress-ng command-line arguments sent over SSH to each target node.
 
 ---
 
@@ -22,7 +22,7 @@ Workload profiles are YAML files stored in `config/profiles/stress-ng/`. They de
 ### CPU Stress (`cpu-stress.yml`)
 
 ```yaml
-# config/profiles/stress-ng/cpu-stress.yml
+# tools/stress-ng/config/profiles/cpu-stress.yml
 name: cpu-stress
 description: Saturate all logical CPUs using compute and cache stressors
 category: cpu
@@ -48,7 +48,7 @@ metrics: true
 ### Memory Stress (`memory-stress.yml`)
 
 ```yaml
-# config/profiles/stress-ng/memory-stress.yml
+# tools/stress-ng/config/profiles/memory-stress.yml
 name: memory-stress
 description: Exercise virtual memory, anonymous mappings, and memory bandwidth
 category: memory
@@ -76,7 +76,7 @@ metrics: true
 ### I/O Stress (`io-stress.yml`)
 
 ```yaml
-# config/profiles/stress-ng/io-stress.yml
+# tools/stress-ng/config/profiles/io-stress.yml
 name: io-stress
 description: Stress disk I/O with mixed sequential and random patterns using hdd and iomix stressors
 category: storage

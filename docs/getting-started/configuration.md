@@ -123,10 +123,10 @@ The VMFleet scripts read `tools\vmfleet\config\vmfleet.json`, the file generated
 
 ## Workload Profiles
 
-Each solution has predefined workload profiles in `config/profiles/{solution}/`:
+Each solution has predefined workload profiles in `tools/<tool>/config/profiles/`:
 
 ```yaml
-# config/profiles/vmfleet/general.yml
+# tools/vmfleet/config/profiles/general.yml
 profile:
   name: "General"
   description: "Balanced read/write workload for general validation"
@@ -151,7 +151,6 @@ keyvault:
   secrets:
     cluster_admin_password: "hci-cluster-admin-pwd"
     cluster_admin_username: "hci-cluster-admin-user"
-    azure_client_secret: "sp-client-secret"
 ```
 
 Scripts use `CredentialManager` to retrieve credentials without knowing the storage mechanism:

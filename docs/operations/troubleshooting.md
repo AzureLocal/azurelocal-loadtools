@@ -74,7 +74,7 @@ Get-AzKeyVaultSecret -VaultName "kv-azurelocal-loadtools" -Name "linux-ssh-key" 
 |-------|-----|
 | Not logged in | `Connect-AzAccount` |
 | Wrong subscription selected | `Set-AzContext -SubscriptionId "..."` |
-| Service principal secret expired | Rotate the secret in Entra ID; update GitHub Secrets |
+| Sign-in expired or the identity lost its vault role | Sign in again (`Connect-AzAccount`); on a runner use a managed identity or workload identity federation (no stored secret) and check its role on the vault |
 | Managed identity not assigned | Assign the runner VM's managed identity the `Key Vault Secrets User` role |
 | Vault name wrong in variables.yml | Check `azure.key_vault_name` in your variables file |
 

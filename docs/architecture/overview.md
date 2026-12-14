@@ -57,7 +57,7 @@ The monitoring layer runs in parallel with execution, capturing Windows Performa
 | Component | Location | Responsibility |
 |-----------|----------|---------------|
 | MonitoringManager module | `common/modules/MonitoringManager/` | PerfMon collection, Azure Monitor push |
-| Alert rules files | `monitoring/<tool>/alert-rules.yml` | Per-tool alert definitions |
+| Alert rules files | `tools/<tool>/monitoring/alerts/alert-rules.yml` | Per-tool alert definitions |
 | Grafana dashboards | `monitoring/dashboards/` | Real-time visualisation |
 
 ### Layer 5 — Reporting

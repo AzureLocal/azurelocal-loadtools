@@ -86,7 +86,7 @@ After a test completes, you will have:
 | Scripts | `tools/stress-ng/scripts/` |
 | Workload Profiles | `tools/stress-ng/config/profiles/` |
 | Ansible Playbooks | `tools/stress-ng/playbooks/` |
-| Alert Rules | `tools/stress-ng/monitoring/alert-rules.yml` |
+| Alert Rules | `tools/stress-ng/monitoring/alerts/alert-rules.yml` |
 | Report Templates | `tools/stress-ng/reports/templates/` |
 | Tests | `tools/stress-ng/tests/` |
 | Logs | `tools/stress-ng/logs/` |

@@ -40,10 +40,10 @@ This page provides a side-by-side comparison of all tools in the Azure Local Loa
 
 | Tool | Profile Count | Profile Files Location |
 |------|:------------:|----------------------|
-| fio | 5 | `config/profiles/fio/` |
-| iPerf3 | 3 | `config/profiles/iperf/` |
-| HammerDB | 2 | `config/profiles/hammerdb/` |
-| stress-ng | 3 | `config/profiles/stress-ng/` |
+| fio | 5 | `tools/fio/config/profiles/` |
+| iPerf3 | 3 | `tools/iperf/config/profiles/` |
+| HammerDB | 2 | `tools/hammerdb/config/profiles/` |
+| stress-ng | 3 | `tools/stress-ng/config/profiles/` |
 | VMFleet | N/A | `config/` (config-driven, not profile-driven) |
 
 ---

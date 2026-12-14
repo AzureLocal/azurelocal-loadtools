@@ -87,7 +87,7 @@ After a test completes, you will have:
 | Scripts | `tools/fio/scripts/` |
 | Workload Profiles | `tools/fio/config/profiles/` |
 | Ansible Playbooks | `tools/fio/playbooks/` |
-| Alert Rules | `tools/fio/monitoring/alert-rules.yml` |
+| Alert Rules | `tools/fio/monitoring/alerts/alert-rules.yml` |
 | Report Templates | `tools/fio/reports/templates/` |
 | Tests | `tools/fio/tests/` |
 | Logs | `tools/fio/logs/` |

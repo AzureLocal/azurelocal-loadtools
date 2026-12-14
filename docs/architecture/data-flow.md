@@ -47,7 +47,7 @@ Report templates rely on this envelope structure; adding a new tool requires a c
 
 ### Alert Rule Evaluation
 
-Alert rules are defined in `monitoring/<tool>/alert-rules.yml`. Each rule specifies:
+Alert rules are defined in `tools/<tool>/monitoring/alerts/alert-rules.yml`. Each rule specifies:
 
 | Field | Description |
 |-------|-------------|

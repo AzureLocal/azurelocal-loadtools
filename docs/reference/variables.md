@@ -12,7 +12,7 @@ All load testing tools read their **test settings** from one file: `config/varia
 
     - `infrastructure.yml` (not in this repository) — the cluster, nodes, domain, volume, Azure scope and Key Vault; `config/clusters/` held a per-cluster file in the earlier layout, which is still read with a warning
     - `config/credentials/` — Key Vault credential mappings
-    - `config/profiles/` — Workload profiles (vmfleet, fio, iperf, etc.)
+    - `tools/<tool>/config/profiles/` — Workload profiles (vmfleet, fio, iperf, etc.)
     - `config/variables/` — Master variable registry and solution schemas
 
 ---
@@ -175,7 +175,7 @@ testing:
 | Variable | Type | Required | Description | Default |
 |----------|------|:--------:|-------------|---------|
 | `testing.default_tool` | string | **Yes** | Default tool: `vmfleet`, `fio`, `iperf`, `hammerdb`, `stress-ng` | `vmfleet` |
-| `testing.default_profile` | string | No | Profile name from `config/profiles/<tool>/` | `general` |
+| `testing.default_profile` | string | No | Profile name from `tools/<tool>/config/profiles/` | `general` |
 | `testing.duration_seconds` | integer | No | Duration of each test pass in seconds | `300` |
 | `testing.warmup_seconds` | integer | No | Warmup period before measurement | `60` |
 

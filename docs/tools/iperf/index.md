@@ -85,7 +85,7 @@ After a test completes, you will have:
 |-----------|------|
 | Scripts | `tools/iperf/scripts/` |
 | Workload Profiles | `tools/iperf/config/profiles/` |
-| Alert Rules | `tools/iperf/monitoring/alert-rules.yml` |
+| Alert Rules | `tools/iperf/monitoring/alerts/alert-rules.yml` |
 | Report Templates | `tools/iperf/reports/templates/` |
 | Tests | `tools/iperf/tests/` |
 | Logs | `tools/iperf/logs/` |
